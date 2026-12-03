@@ -9,10 +9,10 @@ updates:
     cooldown:
       default-days: 0
 
-groups:
-  github-actions:
-    patterns:
-      - "*"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
@@ -22,10 +22,10 @@ groups:
     cooldown:
       default-days: 0
 
-groups:
-  pip:
-    patterns:
-      - "*"
+    groups:
+      pip:
+        patterns:
+          - "*"
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
@@ -35,15 +35,15 @@ groups:
     cooldown:
       default-days: 0
 
-open-pull-requests-limit: 10
-groups:
-  docker-minor-patch:
-    update-types:
-      - "minor"
-      - "patch"
-  docker-major:
-    update-types:
-      - "major"
+    open-pull-requests-limit: 10
+    groups:
+      docker-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+      docker-major:
+        update-types:
+          - "major"
   - package-ecosystem: "helm"
     directory: "/helm/kube-snorlax"
     schedule:
@@ -53,12 +53,12 @@ groups:
     cooldown:
       default-days: 0
 
-open-pull-requests-limit: 10
-groups:
-  helm-minor-patch:
-    update-types:
-      - "minor"
-      - "patch"
-  helm-major:
-    update-types:
-      - "major"
+    open-pull-requests-limit: 10
+    groups:
+      helm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+      helm-major:
+        update-types:
+          - "major"
