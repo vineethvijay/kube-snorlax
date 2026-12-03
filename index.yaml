@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   kube-snorlax:
   - apiVersion: v2
+    appVersion: 0.5.0
+    created: "2026-12-03T18:02:55.824468866Z"
+    description: Scale-to-zero with wake-on-request for Kubernetes. Sleep idle services,
+      wake them instantly on HTTP access.
+    digest: 20691e0e071ba6aa671abbbced183d87b42d16a0c58d5156a3be97f9b547b555
+    name: kube-snorlax
+    type: application
+    urls:
+    - https://github.com/vineethvijay/kube-snorlax/releases/download/kube-snorlax-0.5.0/kube-snorlax-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v2
     appVersion: 0.4.0
     created: "2026-04-18T20:40:46.501256296Z"
     description: Scale-to-zero with wake-on-request for Kubernetes. Sleep idle services,
@@ -34,4 +45,4 @@ entries:
     urls:
     - https://github.com/vineethvijay/kube-snorlax/releases/download/kube-snorlax-0.2.0/kube-snorlax-0.2.0.tgz
     version: 0.2.0
-generated: "2026-04-18T20:40:46.50126566Z"
+generated: "2026-12-03T18:02:55.824483828Z"
